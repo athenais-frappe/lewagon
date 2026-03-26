@@ -1,0 +1,23 @@
+/* ===== Button ===== */
+/* Primary blue button */
+
+.btn-blue {
+  background-color: #6B72E1;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: black;
+}
+.btn-blue {
+  ...
+  cursor: pointer;
+}

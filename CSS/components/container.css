@@ -1,0 +1,32 @@
+/* ===== Container ===== */
+/* Centers the content and limits max width */
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 960px) {
+  .container {
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    max-width: 400px;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    max-width: 300px;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,38 @@
+/* ===== Importing Google Fonts ===== */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* ===== Importing component files ===== */
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+/* ===== General style rules ===== */
+body {
+  font-family: 'Lora', serif;
+  font-size: 17px;
+  font-weight: lighter;
+  margin: 0px;
+  background-color: #FF69B4;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Social links */
+#social-links li a {
+  color: #E94E77;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#social-links li a:hover {
+  text-decoration: underline;
+}
